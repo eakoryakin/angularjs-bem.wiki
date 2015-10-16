@@ -1,0 +1,1 @@
+ajsBem.element(blockName, elementName)
