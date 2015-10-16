@@ -1,1 +1,0 @@
-ajsBem.blockModifier(blockName, modifiers)
