@@ -1,1 +1,0 @@
-ajsBem.block(blockName, modifiers, cssClasses)
