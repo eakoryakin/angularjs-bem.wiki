@@ -24,7 +24,7 @@ Type: `String`
 
 An object with modifiers.
 
-Type: `Array`
+Type: `Object`
 
 ## Examples
 **Creates a CSS class of the block using the name of the block and an object with modifiers**:
@@ -59,7 +59,7 @@ Type: `String`
 
 An object with modifiers.
 
-Type: `Array`
+Type: `Object`
 
 **`cssClasses`**
 
