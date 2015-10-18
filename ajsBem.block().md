@@ -31,7 +31,9 @@ Type: `Object`
 
 Code:
 
-    var blockCssClass = ajsBem.block('product', { isSelected: '', isFocused: '', size: 'xs'});
+    var blockCssClass = ajsBem.block(
+        'product', { isSelected: '', isFocused: '', size: 'xs'}
+    );
 
 Result:
 
@@ -72,7 +74,9 @@ Type: `Array`
 
 Code:
 
-    var blockCssClass = ajsBem.block('product', { isSelected: '', isFocused: '', size: 'xs' }, ['clearfix']);
+    var blockCssClass = ajsBem.block(
+        'product', { isSelected: '', isFocused: '', size: 'xs' }, ['clearfix']
+    );
 
 Result:
 
