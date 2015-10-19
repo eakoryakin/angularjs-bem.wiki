@@ -1,10 +1,10 @@
 # Fields
-[ajsBem.elementSeparator](/eakoryakin/angularjs-bem/wiki/ajsBem.elementSeparator)  
-[ajsBem.modifierSeparator](/eakoryakin/angularjs-bem/wiki/ajsBem.modifierSeparator)  
-[ajsBem.modifierValueSeparator](/eakoryakin/angularjs-bem/wiki/ajsBem.modifierValueSeparator)
+[eqBem.elementSeparator](/eakoryakin/angularjs-bem/wiki/eqBem.elementSeparator)  
+[eqBem.modifierSeparator](/eakoryakin/angularjs-bem/wiki/eqBem.modifierSeparator)  
+[eqBem.modifierValueSeparator](/eakoryakin/angularjs-bem/wiki/eqBem.modifierValueSeparator)
 
 # Methods
-[ajsBem.block()](/eakoryakin/angularjs-bem/wiki/ajsBem.block())  
-[ajsBem.blockModifier()](/eakoryakin/angularjs-bem/wiki/ajsBem.blockModifier())  
-[ajsBem.element()](/eakoryakin/angularjs-bem/wiki/ajsBem.element())  
-[ajsBem.elementModifier()](/eakoryakin/angularjs-bem/wiki/ajsBem.elementModifier())
+[eqBem.block()](/eakoryakin/angularjs-bem/wiki/eqBem.block())  
+[eqBem.blockModifier()](/eakoryakin/angularjs-bem/wiki/eqBem.blockModifier())  
+[eqBem.element()](/eakoryakin/angularjs-bem/wiki/eqBem.element())  
+[eqBem.elementModifier()](/eakoryakin/angularjs-bem/wiki/eqBem.elementModifier())
