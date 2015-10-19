@@ -26,7 +26,7 @@ Type: `Object`
 
 Code:
 
-    var blockModifierCssClass = ajsBem.blockModifier(
+    var blockModifierCssClass = eqBem.blockModifier(
         'product', { isSelected: '', isFocused: '', size: 'xs' }
     );
 
