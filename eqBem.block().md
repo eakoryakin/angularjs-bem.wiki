@@ -1,8 +1,8 @@
 # Overloads
-* [ajsBem.block(blockName, modifiers)](#ajsbemblockblockname-modifiers)
-* [ajsBem.block(blockName, modifiers, cssClasses)](#ajsbemblockblockname-modifiers-cssclasses)
+* [eqBem.block(blockName, modifiers)](#ajsbemblockblockname-modifiers)
+* [eqBem.block(blockName, modifiers, cssClasses)](#ajsbemblockblockname-modifiers-cssclasses)
 
-# ajsBem.block(blockName, modifiers)  
+# eqBem.block(blockName, modifiers)  
 Version added: 1.0.0
 
 ## Summary
@@ -31,7 +31,7 @@ Type: `Object`
 
 Code:
 
-    var blockCssClass = ajsBem.block(
+    var blockCssClass = eqBem.block(
         'product', { isSelected: '', isFocused: '', size: 'xs'}
     );
 
@@ -39,7 +39,7 @@ Result:
 
     'product product_is-selected product_is-focused product_size_xs'
 
-# ajsBem.block(blockName, modifiers, cssClasses)  
+# eqBem.block(blockName, modifiers, cssClasses)  
 Version added: 1.0.0
 
 ## Summary
@@ -74,7 +74,7 @@ Type: `Array`
 
 Code:
 
-    var blockCssClass = ajsBem.block(
+    var blockCssClass = eqBem.block(
         'product', { isSelected: '', isFocused: '', size: 'xs' }, ['clearfix']
     );
 
