@@ -1,23 +1,23 @@
 # API
 ## Fields
-### [ajsBem.elementSeparator](/eakoryakin/angularjs-bem/wiki/ajsBem.elementSeparator)
+### [eqBem.elementSeparator](/eakoryakin/angularjs-bem/wiki/eqBem.elementSeparator)
 The separator that is used for separating the name of the block from the name of the element.
 
-### [ajsBem.modifierSeparator](/eakoryakin/angularjs-bem/wiki/ajsBem.modifierSeparator)
+### [eqBem.modifierSeparator](/eakoryakin/angularjs-bem/wiki/eqBem.modifierSeparator)
 The separator that is used for separating the name of the block or element from the name of the modifier.
 
-### [ajsBem.modifierValueSeparator](/eakoryakin/angularjs-bem/wiki/ajsBem.modifierValueSeparator)
+### [eqBem.modifierValueSeparator](/eakoryakin/angularjs-bem/wiki/eqBem.modifierValueSeparator)
 The separator that is used for separating the name of the modifier from the value of the modifier.
 
 ## Methods
-### [ajsBem.block()](/eakoryakin/angularjs-bem/wiki/ajsBem.block())
+### [eqBem.block()](/eakoryakin/angularjs-bem/wiki/eqBem.block())
 Creates a CSS class of the block.
 
-### [ajsBem.blockModifier()](/eakoryakin/angularjs-bem/wiki/ajsBem.blockModifier())
+### [eqBem.blockModifier()](/eakoryakin/angularjs-bem/wiki/eqBem.blockModifier())
 Creates a CSS class of the block's modifier.
 
-### [ajsBem.element()](/eakoryakin/angularjs-bem/wiki/ajsBem.element())
+### [eqBem.element()](/eakoryakin/angularjs-bem/wiki/eqBem.element())
 Creates a CSS class of the element.
 
-### [ajsBem.elementModifier()](/eakoryakin/angularjs-bem/wiki/ajsBem.elementModifier())
+### [eqBem.elementModifier()](/eakoryakin/angularjs-bem/wiki/eqBem.elementModifier())
 Creates a CSS class of the element's modifier.
