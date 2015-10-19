@@ -17,7 +17,7 @@ Type: `String`
 
 Code:
 
-    var elementCssClass = ajsBem.element('product', 'name', { size: 'xs' });
+    var elementCssClass = eqBem.element('product', 'name', { size: 'xs' });
 
 Result:
 
@@ -27,8 +27,8 @@ Result:
 
 Code:
 
-    ajsBem.modifierSeparator = '-';
-    var elementCssClass = ajsBem.element('product', 'name', { size: 'xs' });
+    eqBem.modifierSeparator = '-';
+    var elementCssClass = eqBem.element('product', 'name', { size: 'xs' });
 
 Result:
 
