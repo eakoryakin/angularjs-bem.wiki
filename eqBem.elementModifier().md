@@ -32,7 +32,7 @@ Type: `Object`
 
 Code:
 
-    var elementModifierCssClass = ajsBem.elementModifier(
+    var elementModifierCssClass = eqBem.elementModifier(
         'product', 'name', { isSelected: '', isFocused: '', size: 'xs' }
     );
 
