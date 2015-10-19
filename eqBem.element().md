@@ -1,9 +1,9 @@
 # Overloads
-* [ajsBem.element(blockName, elementName)](#ajsbemelementblockname-elementname)
-* [ajsBem.element(blockName, elementName, modifiers)](#ajsbemelementblockname-elementname-modifiers)
-* [ajsBem.element(blockName, elementName, modifiers, cssClasses)](#ajsbemelementblockname-elementname-modifiers-cssclasses)
+* [eqBem.element(blockName, elementName)](#ajsbemelementblockname-elementname)
+* [eqBem.element(blockName, elementName, modifiers)](#ajsbemelementblockname-elementname-modifiers)
+* [eqBem.element(blockName, elementName, modifiers, cssClasses)](#ajsbemelementblockname-elementname-modifiers-cssclasses)
 
-# ajsBem.element(blockName, elementName)  
+# eqBem.element(blockName, elementName)  
 Version added: 1.0.0
 
 ## Summary
@@ -32,13 +32,13 @@ Type: `String`
 
 Code:
 
-    var elementCssClass = ajsBem.element('product', 'name');
+    var elementCssClass = eqBem.element('product', 'name');
 
 Result:
 
     'product__name'
 
-# ajsBem.element(blockName, elementName, modifiers)  
+# eqBem.element(blockName, elementName, modifiers)  
 Version added: 1.0.0
 
 ## Summary
@@ -73,7 +73,7 @@ Type: `Object`
 
 Code:
 
-    var elementCssClass = ajsBem.element(
+    var elementCssClass = eqBem.element(
         'product', 'name', { isSelected: '', isFocused: '', size: 'xs' }
     );
 
@@ -81,7 +81,7 @@ Result:
 
     'product__name product__name_is-selected product__name_is-focused product__name_size_xs'
 
-# ajsBem.element(blockName, elementName, modifiers, cssClasses)  
+# eqBem.element(blockName, elementName, modifiers, cssClasses)  
 Version added: 1.0.0
 
 ## Summary
@@ -122,7 +122,7 @@ Type: `Array`
 
 Code:
 
-    var elementCssClass = ajsBem.element(
+    var elementCssClass = eqBem.element(
         'product', 'name', { isSelected: '', isFocused: '', size: 'xs' }, ['clearfix']
     );
 
