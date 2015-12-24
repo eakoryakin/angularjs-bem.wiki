@@ -1,3 +1,21 @@
+# Getting started
+## Dependencies
+* [AngularJS](http://angularjs.org/) (1.2.x or higher).
+
+## Download
+Download it using npm:
+
+`npm install angularjs-bem`
+
+Alternatively it can be downloaded [directly](/eakoryakin/angularjs-bem/blob/master/build/angularjs-bem.min.js).
+
+## Installation
+`<script src="node_modules/angularjs-bem/build/angularjs-bem.min.js"></script>`
+
+As soon as you've downloaded the file and included it in your page you just need to declare a dependency on it:
+
+`angular.module('app', ['AngularJS.BEM']);`
+
 # API
 ## Fields
 ### [eqBem.elementSeparator](/eakoryakin/angularjs-bem/wiki/eqBem.elementSeparator)
